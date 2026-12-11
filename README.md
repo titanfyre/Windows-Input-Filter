@@ -81,11 +81,6 @@ application per edition at a time.
 
 ## Build the SDK and examples
 
-Demo/evaluation driver source is available; see [driver/README.md](driver/README.md) for
-build instructions and separate evaluation-source terms. Those terms apply to
-Titan-authored driver code. Third-party source licenses and existing application/SDK
-licenses remain applicable. Full/commercial implementation and private signing or
-activation material are excluded.
 
 ```powershell
 .\Build.ps1 -Target SDK
@@ -95,7 +90,7 @@ activation material are excluded.
 
 Requires Visual Studio 2022 C++ tools, CMake and the Windows SDK. Builds do not
 install or capture devices. Installer source is included; its recovery components
-are supplied as precompiled user-mode binaries. Demo driver source and its build/license notes are documented in [driver/README.md](driver/README.md). Full/commercial driver implementation, PDBs and private signing/test material are excluded. Installer builds require this
+are supplied as precompiled user-mode binaries. Full/commercial driver implementation, PDBs and private signing/test material are excluded. Installer builds require this
 edition's matching signed payload and retain Microsoft signature checks.
 
 ## Origin and licensing
